@@ -31,14 +31,20 @@ body {
     font-weight: bold;
   }
 
-  .nav a {
-    color: #fff;
-    margin-left: 20px;
-
-    &:hover {
-      color: #fbbf24;
+  .nav {
+    display: flex;
+    align-items: center;
+    
+    a {
+      color: #fff;
+      margin-left: 20px;
+  
+      &:hover {
+        color: #fbbf24;
+      }
     }
   }
+
 }
 
 .main {
